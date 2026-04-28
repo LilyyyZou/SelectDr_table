@@ -1,0 +1,5 @@
+CPT_Code,impacted_organ,depth_of_invasion,modality,procedure_type,anesthesia_level
+43239,Digestive,Endoluminal,Endoscopic,Diagnostic,MAC/Sedation
+33533,Cardiovascular,Open Surgical,Manual,Surgical,General Anesthesia
+90853,Nervous,Non-Invasive,Manual,Therapeutic,None
+50590,Genitourinary,Non-Invasive,Radiological/Imaging,Therapeutic,MAC/Sedation
